@@ -14,7 +14,7 @@
 - `casos-de-teste.xlsx`: Planilha com o planejamento dos 15 casos de teste (`CT01`–`CT15`).
 - `evidencias/automatizados/`: Registro em vídeo (`registro-em-video-dos-testes.mp4`) e log de execução (`resultado-execucao.txt`).
 - `evidencias/manuais/`: Capturas de tela dos 5 testes manuais (`CT11`–`CT15`) e relatório `relatorio-testes-manuais.md`/`.pdf`.
-- `relatorio-tecnico.md` e `relatorio-tecnico.pdf`: Relatório técnico completo da atividade.
+- `relatorio-tecnico.pdf`: Relatório técnico completo da atividade.
 
 ## Como instalar e executar os testes
 
