@@ -16,6 +16,8 @@ main.pdf
 *.fdb_latexmk
 *.bib
 *.cls
+*.snm
+*.nav
 
 cypress/downloads/
 cypress/downloads/*
