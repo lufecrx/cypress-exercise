@@ -5,43 +5,42 @@
 
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
   │ Cypress:        16.5.0                                                                         │
-  │ Browser:        Electron 150 (headless) (deprecated)                                           │
-  │ Node Version:   v26.13.1 (/usr/bin/node)                                                       │
+  │ Browser:        Firefox 161 (headless)                                                         │
+  │ Node Version:   v26.14.0 (/usr/bin/node)                                                       │
   │ Specs:          4 found (carrinho.cy.js, checkout.cy.js, login.cy.js, produtos.cy.js)          │
   │ Searched:       cypress/e2e/**/*.cy.{js,jsx,ts,tsx}                                            │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-Warning: The Electron browser is deprecated as a test browser and will be removed in a future version of Cypress.
-
-Switch to Chrome or another installed browser to avoid a breaking change when you upgrade.
-
-Read more about supported browsers: https://on.cypress.io/launching-browsers
 
 
 ────────────────────────────────────────────────────────────────────────────────────────────────────
                                                                                                     
   Running:  carrinho.cy.js                                                                  (1 of 4)
 
+Your project has set the configuration option: `chromeWebSecurity` to `false`.
+
+This option will not have an effect in Firefox. Tests that rely on web security being disabled will not run as expected.
+
 
   Carrinho de Compras - SauceDemo
-    ✓ CT07 - Deve adicionar produto ao carrinho a partir da vitrine (1042ms)
-    ✓ CT08 - Deve remover produto dentro da página do carrinho (657ms)
+    ✓ CT07 - Deve adicionar produto ao carrinho a partir da vitrine (1297ms)
+    ✓ CT08 - Deve remover produto dentro da página do carrinho (688ms)
+    ✓ CT20 - Deve adicionar item ao carrinho, realizar logout, retornar ao login e verificar o carrinho (9132ms)
 
 
-  2 passing (2s)
+  3 passing (11s)
 
 
   (Results)
 
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ Tests:        2                                                                                │
-  │ Passing:      2                                                                                │
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
   │ Failing:      0                                                                                │
   │ Pending:      0                                                                                │
   │ Skipped:      0                                                                                │
   │ Screenshots:  0                                                                                │
   │ Video:        false                                                                            │
-  │ Duration:     1 second                                                                         │
+  │ Duration:     11 seconds                                                                       │
   │ Spec Ran:     carrinho.cy.js                                                                   │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
 
@@ -50,43 +49,19 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
                                                                                                     
   Running:  checkout.cy.js                                                                  (2 of 4)
 
+Your project has set the configuration option: `chromeWebSecurity` to `false`.
+
+This option will not have an effect in Firefox. Tests that rely on web security being disabled will not run as expected.
+
 
   Finalização de Compra (Checkout) - SauceDemo
-    ✓ CT09 - Deve concluir uma compra completa com dados válidos (1366ms)
-    ✓ CT10 - Deve impedir avanço no checkout quando First Name estiver vazio (972ms)
+    ✓ CT09 - Deve concluir uma compra completa com dados válidos (1431ms)
+    ✓ CT10 - Deve impedir avanço no checkout quando First Name estiver vazio (1010ms)
+    ✓ CT17 - Deve visualizar informações no resumo do pedido (1151ms)
+    ✓ CT018 - Deve validar o PDF do pedido realizado (3704ms)
 
 
-  2 passing (2s)
-
-
-  (Results)
-
-  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ Tests:        2                                                                                │
-  │ Passing:      2                                                                                │
-  │ Failing:      0                                                                                │
-  │ Pending:      0                                                                                │
-  │ Skipped:      0                                                                                │
-  │ Screenshots:  0                                                                                │
-  │ Video:        false                                                                            │
-  │ Duration:     2 seconds                                                                        │
-  │ Spec Ran:     checkout.cy.js                                                                   │
-  └────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-
-────────────────────────────────────────────────────────────────────────────────────────────────────
-                                                                                                    
-  Running:  login.cy.js                                                                     (3 of 4)
-
-
-  Autenticação - SauceDemo
-    ✓ CT01 - Deve realizar login com usuário válido (standard_user) (620ms)
-    ✓ CT02 - Deve impedir login com senha incorreta (428ms)
-    ✓ CT03 - Deve impedir acesso de usuário bloqueado (locked_out_user) (420ms)
-    ✓ CT04 - Deve validar obrigatoriedade dos campos no formulário de login (155ms)
-
-
-  4 passing (2s)
+  4 passing (12s)
 
 
   (Results)
@@ -99,7 +74,42 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
   │ Skipped:      0                                                                                │
   │ Screenshots:  0                                                                                │
   │ Video:        false                                                                            │
-  │ Duration:     1 second                                                                         │
+  │ Duration:     12 seconds                                                                       │
+  │ Spec Ran:     checkout.cy.js                                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  login.cy.js                                                                     (3 of 4)
+
+Your project has set the configuration option: `chromeWebSecurity` to `false`.
+
+This option will not have an effect in Firefox. Tests that rely on web security being disabled will not run as expected.
+
+
+  Autenticação - SauceDemo
+    ✓ CT01 - Deve realizar login com usuário válido (standard_user) (621ms)
+    ✓ CT02 - Deve impedir login com senha incorreta (458ms)
+    ✓ CT03 - Deve impedir acesso de usuário bloqueado (locked_out_user) (449ms)
+    ✓ CT04 - Deve validar obrigatoriedade dos campos no formulário de login (176ms)
+    ✓ CT19 - Deve abrir/fechar o menu lateral, navegar entre telas e retornar (8953ms)
+
+
+  5 passing (11s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        5                                                                                │
+  │ Passing:      5                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     10 seconds                                                                       │
   │ Spec Ran:     login.cy.js                                                                      │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
 
@@ -108,26 +118,31 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
                                                                                                     
   Running:  produtos.cy.js                                                                  (4 of 4)
 
+Your project has set the configuration option: `chromeWebSecurity` to `false`.
+
+This option will not have an effect in Firefox. Tests that rely on web security being disabled will not run as expected.
+
 
   Produtos e Navegação - SauceDemo
-    ✓ CT05 - Deve ordenar produtos por preço (menor para maior) (760ms)
-    ✓ CT06 - Deve exibir a página de detalhes de um produto (555ms)
+    ✓ CT05 - Deve ordenar produtos por preço (menor para maior) (782ms)
+    ✓ CT06 - Deve exibir a página de detalhes de um produto (544ms)
+    ✓ CT16 - Deve verificar Lazy Load, Spinner e Slider no catálogo (8844ms)
 
 
-  2 passing (1s)
+  3 passing (10s)
 
 
   (Results)
 
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ Tests:        2                                                                                │
-  │ Passing:      2                                                                                │
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
   │ Failing:      0                                                                                │
   │ Pending:      0                                                                                │
   │ Skipped:      0                                                                                │
   │ Screenshots:  0                                                                                │
   │ Video:        false                                                                            │
-  │ Duration:     1 second                                                                         │
+  │ Duration:     10 seconds                                                                       │
   │ Spec Ran:     produtos.cy.js                                                                   │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
 
@@ -139,13 +154,13 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
 
        Spec                                              Tests  Passing  Failing  Pending  Skipped  
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ ✔  carrinho.cy.js                           00:01        2        2        -        -        - │
+  │ ✔  carrinho.cy.js                           00:11        3        3        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  checkout.cy.js                           00:02        2        2        -        -        - │
+  │ ✔  checkout.cy.js                           00:12        4        4        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  login.cy.js                              00:01        4        4        -        -        - │
+  │ ✔  login.cy.js                              00:10        5        5        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  produtos.cy.js                           00:01        2        2        -        -        - │
+  │ ✔  produtos.cy.js                           00:10        3        3        -        -        - │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
-    ✔  All specs passed!                        00:07       10       10        -        -        -  
+    ✔  All specs passed!                        00:44       15       15        -        -        -  
 
